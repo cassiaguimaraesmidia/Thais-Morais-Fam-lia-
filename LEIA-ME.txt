@@ -1,0 +1,32 @@
+ENTREGA DE NATAL — THAIS E FAMÍLIA
+Cassia Guimarães | SOCIAL MEDIA | STORYMAKER
+
+PROJETO
+Projeto independente de entrega de registros fotográficos natalinos para Thais e família. Mantém a identidade visual e os recursos dos outros projetos de Natal, sem alterar nenhum site anterior.
+
+PUBLICAÇÃO NO GITHUB PAGES
+1. Crie um repositório independente chamado: Thais-e-Familia-Natal
+2. Envie o conteúdo desta pasta para a raiz do repositório (index.html, styles.css, script.js, assets/, favicon.svg e .nojekyll).
+3. Em Settings > Pages, selecione a publicação pela branch main / root ou GitHub Actions, conforme seu fluxo.
+4. Endereço esperado após a publicação:
+   https://cassiaguimaraesmidia.github.io/Thais-e-Familia-Natal/
+
+LINK DA GALERIA COMPLETA
+Todos os botões de acesso apontam para:
+https://drive.google.com/drive/folders/1UQO_R1gCiYLrcCl_uLow0DSAvBjDUmwv?usp=sharing
+
+FOTOGRAFIAS
+- Cinco fotografias de prévia foram incluídas em assets/fotos/ no formato WebP.
+- A imagem 01_familia_reunida.webp aparece no destaque inicial.
+- As fotografias podem ser ampliadas em uma lightbox com navegação por botões e teclado.
+- As duas imagens horizontais mantêm um espaço panorâmico na galeria, para evitar cortes excessivos.
+- A galeria completa e os vídeos ficam na pasta do Google Drive acima.
+
+MÚSICA
+O player utiliza o arquivo local assets/audio/jingle-bell-rock-bobby-helms.mp3 (Jingle Bell Rock — Bobby Helms). O site tenta iniciar a reprodução automaticamente; alguns navegadores, especialmente Safari/iPhone, podem exigir que o visitante toque em reproduzir.
+
+IDENTIDADE VISUAL
+- Paleta bordô, creme e dourado.
+- Ilustrações natalinas otimizadas em WebP.
+- Logo oficial e assinatura profissional de Cassia Guimarães.
+- Layout responsivo com caminhos relativos, preparado para GitHub Pages.
